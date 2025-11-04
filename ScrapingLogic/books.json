@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "$100M Leads",
+    "image": "http://99bookstores.com/cdn/shop/files/71_pAHXTcfL._SL1500.jpg?v=1701541486",
+    "url": "https://99bookstores.com/products/100m-leads",
+    "price": "Regular priceRs. 199.00Regular priceRs. 799.00Sale priceRs. 199.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 2,
+    "name": "$100M Money Models: How To Make Money",
+    "image": "http://99bookstores.com/cdn/shop/files/618gRnijdOL._SL1293.jpg?v=1757756836",
+    "url": "https://99bookstores.com/products/100m-money-models-how-to-make-money",
+    "price": "Regular priceRs. 189.00Regular priceRs. 799.00Sale priceRs. 189.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 3,
+    "name": "$100M Offers: How To Make Offers So Good People Feel Stupid Saying No",
+    "image": "http://99bookstores.com/cdn/shop/files/612MJdimYqL._SL1294.jpg?v=1700299540",
+    "url": "https://99bookstores.com/products/100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no",
+    "price": "Regular priceRs. 179.00Regular priceRs. 899.00Sale priceRs. 179.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 4,
+    "name": "( Hindi) Chanakya Neeti with Chanakya Sutra Sahit",
+    "image": "http://99bookstores.com/cdn/shop/files/chanakya-neet-fe60dc47-4214-4f50-a55a-c4722a84787d.jpg?v=1697648473",
+    "url": "https://99bookstores.com/products/hindi-chanakya-neeti-with-chanakya-sutra-sahit",
+    "price": "Regular priceRs. 179.00Regular priceRs. 499.00Sale priceRs. 179.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 5,
+    "name": "( Purple) Diary of a Wimpy Kid Box Set: 15 Books",
+    "image": "http://99bookstores.com/cdn/shop/files/81Xbgo6pmvL._SL1500.jpg?v=1754585988",
+    "url": "https://99bookstores.com/products/purple-boxset-diary-of-a-wimpy-kid-boxset-15-books-collection-books-1-15",
+    "price": "Regular priceRs. 1,499.00Regular priceRs. 4,999.00Sale priceRs. 1,499.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 6,
+    "name": "(5 books set) A Court of Thorns and Roses Paperback Box Set by Sarah J. Maas",
+    "image": "http://99bookstores.com/cdn/shop/products/810Wt_FaYsL._AC_UY327_FMwebp_QL65.webp?v=1698427617",
+    "url": "https://99bookstores.com/products/5-books-set-a-court-of-thorns-and-roses-paperback-box-set",
+    "price": "Regular priceRs. 1,399.00Regular priceRs. 3,999.00Sale priceRs. 1,399.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 7,
+    "name": "(6 Books Combo) Caraval Series & Broken Heart Series by Stephanie Garber",
+    "image": "http://99bookstores.com/cdn/shop/files/Chainsaw-2024-08-01T073031.540.png?v=1722477646",
+    "url": "https://99bookstores.com/products/6-books-combo-caraval-series-broken-heart-series-by-stephanie-garber",
+    "price": "Regular priceRs. 1,299.00Regular priceRs. 4,999.00Sale priceRs. 1,299.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 8,
+    "name": "(COMBO OFFER) Ramayana & Mahabharata Unravelled",
+    "image": "http://99bookstores.com/cdn/shop/products/chainsaw-2023-05-05t132618-046-11zon.jpg?v=1697478845",
+    "url": "https://99bookstores.com/products/combo-offer-ramayana-mahabharata-unravelled",
+    "price": "Regular priceRs. 399.00Regular priceRs. 799.00Sale priceRs. 399.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 9,
+    "name": "(COMBO SET 4 Books ) Toshikazu Kawaguchi SET",
+    "image": "http://99bookstores.com/cdn/shop/files/ce767158-03d7-40e4-9b1e-c01023de3c58.jpg?v=1698301105",
+    "url": "https://99bookstores.com/products/combo-set-4-books-toshikazu-kawaguchi-set",
+    "price": "Regular priceRs. 599.00Regular priceRs. 2,999.00Sale priceRs. 599.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 10,
+    "name": "(COMBO SET) Blue Lock 1-2-3",
+    "image": "http://99bookstores.com/cdn/shop/products/www-11zon.jpg?v=1697476164",
+    "url": "https://99bookstores.com/products/combo-set-blue-lock-1-2-3",
+    "price": "Regular priceRs. 599.00Regular priceRs. 1,999.00Sale priceRs. 599.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 11,
+    "name": "(COMBO SET) Dark Verse Series (Book 1-2-3-4-5-6)",
+    "image": "http://99bookstores.com/cdn/shop/files/olwyi_512.jpg?v=1751528891",
+    "url": "https://99bookstores.com/products/combo-set-dark-verse-series-book-1-2-3-4-5",
+    "price": "Regular priceRs. 1,099.00Regular priceRs. 2,999.00Sale priceRs. 1,099.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 12,
+    "name": "(COMBO SET) Doglapan + Get epic shit done",
+    "image": "http://99bookstores.com/cdn/shop/files/chainsaw-53.png?v=1697629748",
+    "url": "https://99bookstores.com/products/combo-set-doglapan-get-epic-shit-done",
+    "price": "Regular priceRs. 329.00Regular priceRs. 1,299.00Sale priceRs. 329.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 13,
+    "name": "(COMBO SET) Don't Believe Everything You Think + You2 + Attitude is Everything+ Dopamine Detox",
+    "image": "http://99bookstores.com/cdn/shop/files/www-65-11zon.jpg?v=1698213998",
+    "url": "https://99bookstores.com/products/combo-set-dont-believe-everything-you-think-you2-attitude-is-everything-dopamine-detox-per-piece",
+    "price": "Regular priceRs. 399.00Regular priceRs. 1,999.00Sale priceRs. 399.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 14,
+    "name": "(Combo Set) It Start with us + It Ends with us by Colleen Hoover",
+    "image": "http://99bookstores.com/cdn/shop/files/WhatsAppImage2024-05-04at5.13.48PM.jpg?v=1714823085",
+    "url": "https://99bookstores.com/products/combo-set-it-start-with-us-it-ends-with-us",
+    "price": "Regular priceRs. 349.00Regular priceRs. 999.00Sale priceRs. 349.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 15,
+    "name": "(COMBO SET) The Sweetest Oblivion The Maddest Obsession The Darkest Temptation",
+    "image": "http://99bookstores.com/cdn/shop/files/chainsaw-2023-02-16t124416-367-11zon.jpg?v=1698927573",
+    "url": "https://99bookstores.com/products/combo-set-the-sweetest-oblivion-the-maddest-obsession-the-darkest-temptation",
+    "price": "Regular priceRs. 899.00Regular priceRs. 1,999.00Sale priceRs. 899.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 16,
+    "name": "(Combo Set) Yellow Face + Babel",
+    "image": "http://99bookstores.com/cdn/shop/files/WhatsAppImage2023-12-03at7.49.57PM_1.jpg?v=1701613335",
+    "url": "https://99bookstores.com/products/combo-set-yellow-face-babel",
+    "price": "Regular priceRs. 589.00Regular priceRs. 1,999.00Sale priceRs. 589.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 17,
+    "name": "(Combo) Fourth Wing + Iron Flame (Paperback) by Rebecca Yarros",
+    "image": "http://99bookstores.com/cdn/shop/files/special-combo-iron-flame-fourth-wings-original-imagvzczyfpktmph.webp?v=1722092251",
+    "url": "https://99bookstores.com/products/combo-fourth-wing-iron-flame-paperback-by-rebecca-yarros",
+    "price": "Regular priceRs. 749.00Regular priceRs. 1,999.00Sale priceRs. 749.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 18,
+    "name": "(COMBO) Living Untethered + The Untethered Soul",
+    "image": "http://99bookstores.com/cdn/shop/files/shopping.webp?v=1710164876",
+    "url": "https://99bookstores.com/products/combo-living-untethered-the-untethered-soul",
+    "price": "Regular priceRs. 379.00Regular priceRs. 799.00Sale priceRs. 379.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 19,
+    "name": "(COMBO) VAGABOND 4-5-6",
+    "image": "http://99bookstores.com/cdn/shop/files/70baa7c1-2913-4eac-9125-80460189f914.png?v=1698253202",
+    "url": "https://99bookstores.com/products/combo-vagabond-4-5-6",
+    "price": "Regular priceRs. 599.00Regular priceRs. 1,999.00Sale priceRs. 599.00Unit price/perSaleSold out"
+  },
+  {
+    "id": 20,
+    "name": "(Cyrus Haven Series) Good Girl, Bad Girl: A Novel: 1",
+    "image": "http://99bookstores.com/cdn/shop/files/71JpGX7gg9L._AC_UF1000_1000_QL80.jpg?v=1713062115",
+    "url": "https://99bookstores.com/products/good-girl-bad-girl-a-novel-1",
+    "price": "Regular priceRs. 219.00Regular priceRs. 799.00Sale priceRs. 219.00Unit price/perSaleSold out"
+  }
+]

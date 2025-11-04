@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "H&M Product 1",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1307878001.html",
+    "price": ""
+  },
+  {
+    "id": 2,
+    "name": "H&M Product 2",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1305665003.html",
+    "price": ""
+  },
+  {
+    "id": 3,
+    "name": "H&M Product 3",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1284946002.html",
+    "price": ""
+  },
+  {
+    "id": 4,
+    "name": "H&M Product 4",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1303962002.html",
+    "price": ""
+  },
+  {
+    "id": 5,
+    "name": "H&M Product 5",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1297530009.html",
+    "price": ""
+  },
+  {
+    "id": 6,
+    "name": "H&M Product 6",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1318305001.html",
+    "price": ""
+  },
+  {
+    "id": 7,
+    "name": "H&M Product 7",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1301290003.html",
+    "price": ""
+  },
+  {
+    "id": 8,
+    "name": "H&M Product 8",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1288746004.html",
+    "price": ""
+  },
+  {
+    "id": 9,
+    "name": "H&M Product 9",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1308777001.html",
+    "price": ""
+  },
+  {
+    "id": 10,
+    "name": "H&M Product 10",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1288746006.html",
+    "price": ""
+  },
+  {
+    "id": 11,
+    "name": "H&M Product 11",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1308777005.html",
+    "price": ""
+  },
+  {
+    "id": 12,
+    "name": "H&M Product 12",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1308777002.html",
+    "price": ""
+  },
+  {
+    "id": 13,
+    "name": "H&M Product 13",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1313111001.html",
+    "price": ""
+  },
+  {
+    "id": 14,
+    "name": "H&M Product 14",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1288724002.html",
+    "price": ""
+  },
+  {
+    "id": 15,
+    "name": "H&M Product 15",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1307552003.html",
+    "price": ""
+  },
+  {
+    "id": 16,
+    "name": "H&M Product 16",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1288724001.html",
+    "price": ""
+  },
+  {
+    "id": 17,
+    "name": "H&M Product 17",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1310669001.html",
+    "price": ""
+  },
+  {
+    "id": 18,
+    "name": "H&M Product 18",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1310669002.html",
+    "price": ""
+  },
+  {
+    "id": 19,
+    "name": "H&M Product 19",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1310607002.html",
+    "price": ""
+  },
+  {
+    "id": 20,
+    "name": "H&M Product 20",
+    "image": "",
+    "url": "https://www2.hm.com/en_us/productpage.1314651001.html",
+    "price": ""
+  }
+]
